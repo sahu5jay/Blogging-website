@@ -1,0 +1,8 @@
+services:
+  -type: web
+  name: bloggingweb
+  env: python
+  plan: free
+  buildcommand: pip install -r requirements.txt
+  startcommand: python app.py
+  pythonversion: "3.13.1"
